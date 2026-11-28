@@ -1,0 +1,12 @@
+import mongoose from "mongoose";
+
+const blacklistSchema = new mongoose.Schema({
+  token: {
+    type: String,
+    required: [ true, "token is required to be added in blacklist" ]
+  },
+},{ timestamps: true });
+
+const Blacklist = mongoose.model("Blacklist", blacklistSchema);
+
+export default Blacklist;
